@@ -1,0 +1,8 @@
+.godot/
+.DS_Store
+build/
+dist/
+*.import
+busgame3d
+traingame3d
+tools/osm_cache/raw/
